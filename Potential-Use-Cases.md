@@ -25,6 +25,8 @@
   - All questions related to workstations
   - Questions should be specific to the work environment so generic answers are not recommended; specific answers are preferred if possible
 
+- **Also related to the workplace** :
+  - Information regarding the facility, such as rooms present, any important places such as: (Workspaces with directly connected retreat and quiet areas)(https://www.iswe.de/ihre-berufliche-perspektive/fuer-mitarbeitende/menschen-mit-erhoehtem-unterstuetzungsbedarf/tasa-tagesstruktur)
 
 ##
 
